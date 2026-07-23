@@ -1,0 +1,14 @@
+@echo off
+cd /d "%~dp0"
+title ZenBlade AR Launcher
+
+echo ===================================================
+echo   ZENBLADE AR: SPATIAL FRUIT MASTER LAUNCHER
+echo ===================================================
+echo.
+echo [1/2] Menjalankan Python MediaPipe AR Bridge...
+start "" /b ar_bridge\ar_bridge.exe
+timeout /t 2 > nul
+
+echo [2/2] Menjalankan Game Unity (ZenBladeAR)...
+start "" ZenBladeAR.exe
